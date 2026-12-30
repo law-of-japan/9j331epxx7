@@ -1,0 +1,98 @@
+schemaVersion: loj-glyphs/v1alpha3
+revision: q99t5nvf
+notes:
+- id: g1
+  node: 9j331epxx7/main/article/1/paragraph/2
+  offset: 0
+  recorded: ２
+  kind: ambiguous
+  candidates:
+  - ２
+  - '2'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 25頁 第一条第二項の表示番号
+    artifacts:
+    - sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e
+  - source: egov-law
+    locator: 第一条第二項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g2
+  node: 9j331epxx7/main/article/2/paragraph/2
+  offset: 0
+  recorded: ２
+  kind: ambiguous
+  candidates:
+  - ２
+  - '2'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 25頁 第二条第二項の表示番号
+    artifacts:
+    - sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e
+  - source: egov-law
+    locator: 第二条第二項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g3
+  node: 9j331epxx7/supplement/original/paragraph/1
+  offset: 7
+  recorded: １
+  kind: ambiguous
+  candidates:
+  - １
+  - '1'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 25頁 附則第一項の表示番号
+    artifacts:
+    - sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e
+  - source: egov-law
+    locator: 附則第一項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g4
+  node: 9j331epxx7/supplement/original/paragraph/2
+  offset: 10
+  recorded: ２
+  kind: ambiguous
+  candidates:
+  - ２
+  - '2'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 25頁 附則第二項の表示番号
+    artifacts:
+    - sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e
+  - source: egov-law
+    locator: 附則第二項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた
+- id: g5
+  node: 9j331epxx7/supplement/original/paragraph/3
+  offset: 12
+  recorded: ３
+  kind: ambiguous
+  candidates:
+  - ３
+  - '3'
+  basis: provisional
+  evidence:
+  - source: kanpo
+    locator: 25頁 附則第三項の表示番号
+    artifacts:
+    - sha256:393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e
+  - source: egov-law
+    locator: 附則第三項の項番号
+  verification:
+    state: unverified
+    reason: 縦書きの印刷からは項の表示番号の字幅（全角・半角）を決められないため、下書きの資料（e-Gov法令APIの本文）の全角の字を仮に置いた

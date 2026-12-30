@@ -1,0 +1,30 @@
+[
+  {
+    "file": "261228_1404_001.pdf",
+    "source": "官報情報検索サービスの印刷のスキャン（枚方市立中央図書館で印刷）。使った頁は4頁目",
+    "retrieved": "2026-12-28",
+    "sha256": "393f2fdb3867de2a4d2d841507a81644c5b9dd9649285f523b89477cb588b74e",
+    "size": 16666520
+  },
+  {
+    "file": "egov-law-data-411AC0000000127-2026-12-28.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000127",
+    "retrieved": "2026-12-28",
+    "sha256": "4bc87f755eb44e783ea8443f7c86497c3afcba58eeecec2c46c189ba3b356a62",
+    "size": 10797
+  },
+  {
+    "file": "ndl-hourei-0000085821-2026-12-28.html",
+    "url": "https://hourei.ndl.go.jp/simple/detail?lawId=0000085821",
+    "retrieved": "2026-12-28",
+    "sha256": "d26a6e88fc7b9679ca067847ee325ebad94773e5cc993fb3ddd709cfc89ec381",
+    "size": 62988
+  },
+  {
+    "file": "egov-law-revisions-411AC0000000127-2026-12-28.json",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000127",
+    "retrieved": "2026-12-28",
+    "sha256": "b766fec3c889db4999d7c7889f220cf6e00a93c50b33dbbd762e823e7bd2ee7f",
+    "size": 987
+  }
+]
